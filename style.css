@@ -1,0 +1,39 @@
+/* общая таблица стилей для всех страниц */
+body {
+  background-color: #FFFFDD;
+  font-family: "Times New Roman", serif;
+  font-size: 16px;
+  margin: 10px;
+}
+h1 {
+  color: #006600;
+}
+h2 {
+  color: #006600;
+}
+a {
+  color: #0000CC;
+}
+.logo {
+  float: left;
+  margin-right: 15px;
+}
+.menu {
+  clear: both;
+  background-color: #CCFFCC;
+  padding: 5px;
+  border: 1px solid #009900;
+}
+.fon {
+  background-image: url("images/fon.jfif");
+}
+table {
+  border-collapse: collapse;
+}
+td, th {
+  border: 1px solid black;
+  padding: 4px;
+}
+th {
+  background-color: #99CC99;
+}
